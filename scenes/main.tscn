@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://b3rtnhfho620g"]
+
+[ext_resource type="Script" uid="uid://boapfl8nb16ha" path="res://scripts/main.gd" id="1_o5qli"]
+
+[node name="main" type="Control" unique_id=1243429669]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_o5qli")
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=613829141]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 3
+
+[node name="Button" type="Button" parent="GridContainer" unique_id=105307536]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+theme_override_font_sizes/font_size = 60
+
+[node name="Button2" type="Button" parent="GridContainer" unique_id=702672007]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+theme_override_font_sizes/font_size = 60
+
+[node name="Button3" type="Button" parent="GridContainer" unique_id=1045155010]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+theme_override_font_sizes/font_size = 60
+
+[node name="Button4" type="Button" parent="GridContainer" unique_id=806997395]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+theme_override_font_sizes/font_size = 60
+
+[node name="Button5" type="Button" parent="GridContainer" unique_id=1570679913]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+theme_override_font_sizes/font_size = 60
+
+[node name="Button6" type="Button" parent="GridContainer" unique_id=272456427]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+theme_override_font_sizes/font_size = 60
+
+[node name="Button7" type="Button" parent="GridContainer" unique_id=1069892872]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+theme_override_font_sizes/font_size = 60
+
+[node name="Button8" type="Button" parent="GridContainer" unique_id=1251241415]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+theme_override_font_sizes/font_size = 60
+
+[node name="Button9" type="Button" parent="GridContainer" unique_id=1602661963]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+theme_override_font_sizes/font_size = 60
+
+[node name="prompt" type="Label" parent="." unique_id=2070087085]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -102.0
+offset_top = 25.0
+offset_right = 103.0
+offset_bottom = 74.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 35
+text = "Now goes: X"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="reset" type="Button" parent="." unique_id=763836443]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -169.0
+offset_top = -111.0
+offset_right = 170.0
+offset_bottom = -31.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 50
+text = "RESET"
+
+[node name="cpu toggle" type="CheckButton" parent="." unique_id=1117514973]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -258.0
+offset_bottom = 31.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 12
+text = "Activate automated enemy"
+alignment = 2
+
+[connection signal="pressed" from="reset" to="." method="_on_reset_pressed"]
+[connection signal="toggled" from="cpu toggle" to="." method="_on_cpu_toggle_toggled"]
