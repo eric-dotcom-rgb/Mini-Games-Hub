@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://wqtcs0kbxkjc"]
 
 [ext_resource type="FontFile" uid="uid://bi8mhh4hlfjdn" path="res://assets/fonts/BitcountGridDouble_Roman-Light.ttf" id="1_tt47m"]
-[ext_resource type="Script" uid="uid://8nsebb0mpxet" path="res://scripts/connect_4.gd" id="1_v300n"]
+[ext_resource type="Script" uid="uid://8nsebb0mpxet" path="res://scripts/connect4.gd" id="1_v300n"]
 [ext_resource type="FontFile" uid="uid://d27trxaid87fx" path="res://assets/fonts/BitcountGridDouble_Roman-Medium.ttf" id="2_v300n"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h3hst"]
@@ -24,6 +24,27 @@ corner_radius_top_left = 35
 corner_radius_top_right = 35
 corner_radius_bottom_right = 35
 corner_radius_bottom_left = 35
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8i3oj"]
+bg_color = Color(0, 0, 0, 0.6313726)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g5cmn"]
+bg_color = Color(0, 0, 0, 0.8627451)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g3lyp"]
+bg_color = Color(0, 0, 0, 0.74509805)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
 
 [node name="connect 4" type="Control" unique_id=1176757879]
 layout_mode = 3
@@ -441,6 +462,9 @@ grow_horizontal = 2
 grow_vertical = 0
 theme_override_fonts/font = ExtResource("2_v300n")
 theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8i3oj")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_g5cmn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g3lyp")
 text = "RESET"
 
 [node name="menu" type="Button" parent="." unique_id=1985571659]
@@ -450,6 +474,8 @@ offset_left = 16.0
 offset_top = 14.0
 offset_right = 196.0
 offset_bottom = 54.0
+theme_override_fonts/font = ExtResource("1_tt47m")
+theme_override_font_sizes/font_size = 20
 text = "<-- Back to Menu"
 
 [node name="score" type="Label" parent="." unique_id=150564813]

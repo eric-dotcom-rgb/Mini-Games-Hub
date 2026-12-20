@@ -25,6 +25,27 @@ corner_radius_top_right = 5
 corner_radius_bottom_right = 5
 corner_radius_bottom_left = 5
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8i3oj"]
+bg_color = Color(0, 0, 0, 0.6313726)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g5cmn"]
+bg_color = Color(0, 0, 0, 0.8627451)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g3lyp"]
+bg_color = Color(0, 0, 0, 0.74509805)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
 [node name="memory" type="Control" unique_id=898922731]
 layout_mode = 3
 anchors_preset = 15
@@ -233,6 +254,9 @@ grow_horizontal = 2
 grow_vertical = 0
 theme_override_fonts/font = ExtResource("2_32l63")
 theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_8i3oj")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_g5cmn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g3lyp")
 text = "RESET"
 
 [node name="menu" type="Button" parent="." unique_id=1392423585]

@@ -64,7 +64,7 @@ theme_override_constants/v_separation = 6
 columns = 2
 
 [node name="tic tac toe" type="Button" parent="GridContainer" unique_id=1844431244]
-custom_minimum_size = Vector2(260, 60)
+custom_minimum_size = Vector2(280, 60)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_yqeox")
 theme_override_font_sizes/font_size = 35
@@ -74,7 +74,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_kd4fp")
 text = "Tic Tac Toe"
 
 [node name="memory" type="Button" parent="GridContainer" unique_id=248943345]
-custom_minimum_size = Vector2(260, 60)
+custom_minimum_size = Vector2(280, 60)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_yqeox")
 theme_override_font_sizes/font_size = 35
@@ -84,7 +84,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_kd4fp")
 text = "Memory"
 
 [node name="connect 4" type="Button" parent="GridContainer" unique_id=691697854]
-custom_minimum_size = Vector2(260, 60)
+custom_minimum_size = Vector2(280, 60)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_yqeox")
 theme_override_font_sizes/font_size = 35
@@ -93,18 +93,28 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_mxepp")
 theme_override_styles/hover = SubResource("StyleBoxFlat_kd4fp")
 text = "Connect 4"
 
+[node name="whack a mole" type="Button" parent="GridContainer" unique_id=14299547]
+custom_minimum_size = Vector2(280, 60)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_yqeox")
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxFlat_vjb58")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mxepp")
+theme_override_styles/hover = SubResource("StyleBoxFlat_kd4fp")
+text = "Whack A Mole"
+
 [node name="title" type="Label" parent="." unique_id=65077600]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -155.0
-offset_top = 20.0
-offset_right = 157.0
-offset_bottom = 69.0
+offset_left = -252.0
+offset_top = 32.0
+offset_right = 255.0
+offset_bottom = 111.0
 grow_horizontal = 2
 theme_override_fonts/font = ExtResource("1_vjb58")
-theme_override_font_sizes/font_size = 40
+theme_override_font_sizes/font_size = 65
 text = "MINI GAME HUB"
 
 [node name="text" type="Label" parent="." unique_id=582136231]
@@ -112,12 +122,13 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -273.0
-offset_top = 83.0
-offset_right = 274.0
-offset_bottom = 106.0
+offset_left = -505.0
+offset_top = 139.0
+offset_right = 521.0
+offset_bottom = 176.0
 grow_horizontal = 2
 theme_override_fonts/font = ExtResource("1_yqeox")
+theme_override_font_sizes/font_size = 30
 text = "The one and only hub you need to play classic mini games!"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -125,3 +136,4 @@ vertical_alignment = 1
 [connection signal="pressed" from="GridContainer/tic tac toe" to="." method="_on_tic_tac_toe_button_pressed"]
 [connection signal="pressed" from="GridContainer/memory" to="." method="_on_memory_button_pressed"]
 [connection signal="pressed" from="GridContainer/connect 4" to="." method="_on_connect_4_button_pressed"]
+[connection signal="pressed" from="GridContainer/whack a mole" to="." method="_on_whack_a_mole_pressed"]

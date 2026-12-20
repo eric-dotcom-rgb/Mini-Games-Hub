@@ -25,6 +25,27 @@ corner_radius_top_right = 10
 corner_radius_bottom_right = 10
 corner_radius_bottom_left = 10
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o7v0f"]
+bg_color = Color(0, 0, 0, 0.6313726)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2fjcn"]
+bg_color = Color(0, 0, 0, 0.8627451)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0k1eg"]
+bg_color = Color(0, 0, 0, 0.74509805)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
 [node name="main" type="Control" unique_id=1243429669]
 layout_mode = 3
 anchors_preset = 15
@@ -155,23 +176,6 @@ text = "Now goes: X"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="reset" type="Button" parent="." unique_id=763836443]
-layout_mode = 1
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -169.0
-offset_top = -111.0
-offset_right = 170.0
-offset_bottom = -31.0
-grow_horizontal = 2
-grow_vertical = 0
-theme_override_fonts/font = ExtResource("2_1msth")
-theme_override_font_sizes/font_size = 50
-text = "RESET"
-
 [node name="cpu toggle" type="CheckButton" parent="." unique_id=1117514973]
 layout_mode = 1
 anchors_preset = 1
@@ -202,6 +206,26 @@ theme_override_font_sizes/font_size = 30
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="reset" type="Button" parent="." unique_id=763836443]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -169.0
+offset_top = -111.0
+offset_right = 170.0
+offset_bottom = -31.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_1msth")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_o7v0f")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_2fjcn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0k1eg")
+text = "RESET"
+
 [node name="menu button" type="Button" parent="." unique_id=314300444]
 custom_minimum_size = Vector2(220, 40)
 layout_mode = 1
@@ -213,6 +237,6 @@ theme_override_fonts/font = ExtResource("3_w76qr")
 theme_override_font_sizes/font_size = 20
 text = "<-- Back to Menu"
 
-[connection signal="pressed" from="reset" to="." method="_on_reset_pressed"]
 [connection signal="toggled" from="cpu toggle" to="." method="_on_cpu_toggle_toggled"]
+[connection signal="pressed" from="reset" to="." method="_on_reset_pressed"]
 [connection signal="pressed" from="menu button" to="." method="_on_menu_button_pressed"]
