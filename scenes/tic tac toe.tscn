@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://b3rtnhfho620g"]
 
 [ext_resource type="Script" uid="uid://boapfl8nb16ha" path="res://scripts/tic tac toe.gd" id="1_u2c8q"]
-[ext_resource type="FontFile" uid="uid://d27trxaid87fx" path="res://fonts/BitcountGridDouble_Roman-Medium.ttf" id="2_1msth"]
-[ext_resource type="FontFile" uid="uid://bi8mhh4hlfjdn" path="res://fonts/BitcountGridDouble_Roman-Light.ttf" id="3_w76qr"]
+[ext_resource type="FontFile" uid="uid://d27trxaid87fx" path="res://assets/fonts/BitcountGridDouble_Roman-Medium.ttf" id="2_1msth"]
+[ext_resource type="FontFile" uid="uid://bi8mhh4hlfjdn" path="res://assets/fonts/BitcountGridDouble_Roman-Light.ttf" id="3_w76qr"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_biyew"]
 bg_color = Color(2.8878452e-07, 0.48696154, 0.4869616, 1)

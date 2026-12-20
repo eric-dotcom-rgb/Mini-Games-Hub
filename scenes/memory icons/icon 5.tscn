@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bkc7lncoraxef"]
+
+[node name="icon 5" type="Control" unique_id=54622428]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 100.0
+offset_bottom = 100.0
+mouse_filter = 2
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1190556563]
+position = Vector2(-11.45571, 18.031553)
+scale = Vector2(0.1, 0.1)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(228.92694, 105.86449, 227.82693, 389.66452, 467.62692, 390.7645, 468.72696, 411.66452, 462.12692, 430.36447, 447.82693, 447.9645, 424.72696, 465.56448, 579.8269, 465.56448, 564.427, 452.36447, 553.427, 433.66452, 550.12695, 413.86447, 549.027, 390.7645, 782.2269, 391.86447, 782.2269, 103.66449)
+
+[node name="Polygon2D2" type="Polygon2D" parent="." unique_id=223956720]
+position = Vector2(24.678108, 14.145954)
+scale = Vector2(0.1, 0.1)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(483.02692, 230.16449, 481.92694, 518.3645, 596.3269, 520.5645, 598.5269, 231.26448)

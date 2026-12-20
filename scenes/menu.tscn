@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://csqrij3bmhr2"]
 
 [ext_resource type="Script" uid="uid://cs8406cggetag" path="res://scripts/menu.gd" id="1_con2f"]
-[ext_resource type="FontFile" uid="uid://d27trxaid87fx" path="res://fonts/BitcountGridDouble_Roman-Medium.ttf" id="1_vjb58"]
-[ext_resource type="FontFile" uid="uid://bi8mhh4hlfjdn" path="res://fonts/BitcountGridDouble_Roman-Light.ttf" id="1_yqeox"]
+[ext_resource type="FontFile" uid="uid://d27trxaid87fx" path="res://assets/fonts/BitcountGridDouble_Roman-Medium.ttf" id="1_vjb58"]
+[ext_resource type="FontFile" uid="uid://bi8mhh4hlfjdn" path="res://assets/fonts/BitcountGridDouble_Roman-Light.ttf" id="1_yqeox"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vjb58"]
 bg_color = Color(0.0006808576, 0.35017768, 0.6934389, 1)
@@ -10,6 +10,23 @@ corner_radius_top_left = 15
 corner_radius_top_right = 15
 corner_radius_bottom_right = 15
 corner_radius_bottom_left = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mxepp"]
+bg_color = Color(0, 0.19216093, 0.4032776, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kd4fp"]
+bg_color = Color(0, 0.2914507, 0.5873769, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+shadow_color = Color(0, 0, 0, 0.8235294)
+shadow_size = 1
+shadow_offset = Vector2(2, 3)
 
 [node name="menu" type="Control" unique_id=1374253397]
 layout_mode = 3
@@ -50,7 +67,19 @@ layout_mode = 2
 theme_override_fonts/font = ExtResource("1_yqeox")
 theme_override_font_sizes/font_size = 35
 theme_override_styles/normal = SubResource("StyleBoxFlat_vjb58")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mxepp")
+theme_override_styles/hover = SubResource("StyleBoxFlat_kd4fp")
 text = "Tic Tac Toe"
+
+[node name="memory" type="Button" parent="GridContainer" unique_id=248943345]
+custom_minimum_size = Vector2(260, 60)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_yqeox")
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxFlat_vjb58")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mxepp")
+theme_override_styles/hover = SubResource("StyleBoxFlat_kd4fp")
+text = "Memory"
 
 [node name="title" type="Label" parent="." unique_id=65077600]
 layout_mode = 1
@@ -82,3 +111,4 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [connection signal="pressed" from="GridContainer/tic tac toe" to="." method="_on_tic_tac_toe_button_pressed"]
+[connection signal="pressed" from="GridContainer/memory" to="." method="_on_memory_button_pressed"]

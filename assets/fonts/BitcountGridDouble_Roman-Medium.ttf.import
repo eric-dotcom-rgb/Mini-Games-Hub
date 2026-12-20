@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://bi8mhh4hlfjdn"
-path="res://.godot/imported/BitcountGridDouble_Roman-Light.ttf-add67f5a701d383d860a2240fa259423.fontdata"
+uid="uid://d27trxaid87fx"
+path="res://.godot/imported/BitcountGridDouble_Roman-Medium.ttf-81c7368f17abdecf609709881770bfb1.fontdata"
 
 [deps]
 
-source_file="res://fonts/BitcountGridDouble_Roman-Light.ttf"
-dest_files=["res://.godot/imported/BitcountGridDouble_Roman-Light.ttf-add67f5a701d383d860a2240fa259423.fontdata"]
+source_file="res://assets/fonts/BitcountGridDouble_Roman-Medium.ttf"
+dest_files=["res://.godot/imported/BitcountGridDouble_Roman-Medium.ttf-81c7368f17abdecf609709881770bfb1.fontdata"]
 
 [params]
 
