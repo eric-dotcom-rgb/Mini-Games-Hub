@@ -29,8 +29,8 @@ necessary credits to the font are in the OFL.txt in the folder path "assets > fo
 The game is developed by Eric Gervasi
 
 Links:
-Github: https://github.com/eric-dotcom-rgb/Yard-of-Despair/
-Gitlab: https://gitlab.com/eric-gg/yard-of-despair
+Github: https://github.com/eric-dotcom-rgb/
+Gitlab: https://gitlab.com/eric-gg/
 Terra: noobatcoding
 Slack: noobatcoding
 
