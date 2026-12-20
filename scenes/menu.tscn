@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://csqrij3bmhr2"]
+
+[ext_resource type="Script" uid="uid://cs8406cggetag" path="res://scripts/menu.gd" id="1_con2f"]
+[ext_resource type="FontFile" uid="uid://d27trxaid87fx" path="res://fonts/BitcountGridDouble_Roman-Medium.ttf" id="1_vjb58"]
+[ext_resource type="FontFile" uid="uid://bi8mhh4hlfjdn" path="res://fonts/BitcountGridDouble_Roman-Light.ttf" id="1_yqeox"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vjb58"]
+bg_color = Color(0.0006808576, 0.35017768, 0.6934389, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[node name="menu" type="Control" unique_id=1374253397]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_con2f")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1077115187]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.3529412, 0.3529412, 1)
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=1084803551]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -46.5
+offset_top = -20.0
+offset_right = 46.5
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 2
+
+[node name="tic tac toe" type="Button" parent="GridContainer" unique_id=1844431244]
+custom_minimum_size = Vector2(260, 60)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_yqeox")
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxFlat_vjb58")
+text = "Tic Tac Toe"
+
+[node name="title" type="Label" parent="." unique_id=65077600]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -155.0
+offset_top = 20.0
+offset_right = 157.0
+offset_bottom = 69.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_vjb58")
+theme_override_font_sizes/font_size = 40
+text = "MINI GAME HUB"
+
+[node name="text" type="Label" parent="." unique_id=582136231]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -273.0
+offset_top = 83.0
+offset_right = 274.0
+offset_bottom = 106.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_yqeox")
+text = "The one and only hub you need to play classic mini games!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="GridContainer/tic tac toe" to="." method="_on_tic_tac_toe_button_pressed"]

@@ -38,6 +38,11 @@ func _on_buttons_pressed(index):
 func make_move(index):
 	buttons[index].text = current_turn
 	
+	if current_turn == "X":
+		set_button_color(buttons[index], Color("33ae00ff"))
+	else:
+		set_button_color(buttons[index], Color("d30000ff"))
+	
 	if check_win():
 		game_finished = true
 		give_point(current_turn)
@@ -98,6 +103,11 @@ func start_new_round():
 	
 	for b in buttons:
 		b.text = ""
+		
+		b.remove_theme_color_override("font_color")
+		b.remove_theme_color_override("font_hover_color")
+		b.remove_theme_color_override("font_pressed_color")
+		b.remove_theme_color_override("font_focus_color")
 	
 	current_turn = ["X", "O"].pick_random()
 	update_turn_text()
@@ -108,7 +118,7 @@ func start_new_round():
 
 func cpu_move():
 	var current_id = round_id
-	await get_tree().create_timer(0.4).timeout
+	await get_tree().create_timer(1).timeout
 	
 	if game_finished or current_id != round_id:
 		return
@@ -148,6 +158,9 @@ func check_win() -> bool:
 		var c = buttons[combo[2]].text
 		
 		if a != "" and a == b and b == c:
+			for i in combo:
+				set_button_color(buttons[i], Color("7374e3ff"))
+			
 			return true
 	return false
 
@@ -172,3 +185,13 @@ func _on_cpu_toggle_toggled(toggled_on: bool) -> void:
 	vs_cpu = toggled_on
 	update_score_text()
 	start_new_round()
+
+func set_button_color(btn: Button, color: Color):
+	btn.add_theme_color_override("font_color", color)
+	btn.add_theme_color_override("font_hover_color", color)
+	btn.add_theme_color_override("font_pressed_color", color)
+	btn.add_theme_color_override("font_focus_color", color)
+
+
+func _on_menu_button_pressed() -> void:
+	get_tree().change_scene_to_file("res://scenes/menu.tscn")
