@@ -14,10 +14,14 @@ of the executable.
 
 You don't even need a keyboard to play the game! Just press on the buttons and play!
 
+
 # How to play
 
 First, go to github and find the latest release. Then go to the latest release and download the
 executable. Lastly, open it on your PC and enjoy!
+
+<img width="1152" height="648" alt="Screenshot 2026-12-20 231758" src="https://github.com/user-attachments/assets/4a21ae51-643b-44b2-b315-a73b49bdc792" />
+
 
 # Credits
 
