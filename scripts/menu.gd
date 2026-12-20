@@ -6,3 +6,7 @@ func _on_tic_tac_toe_button_pressed() -> void:
 
 func _on_memory_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/memory.tscn")
+
+
+func _on_connect_4_button_pressed() -> void:
+	get_tree().change_scene_to_file("res://scenes/connect4.tscn")

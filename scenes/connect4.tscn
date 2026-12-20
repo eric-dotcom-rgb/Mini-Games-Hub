@@ -1,0 +1,477 @@
+[gd_scene format=3 uid="uid://wqtcs0kbxkjc"]
+
+[ext_resource type="FontFile" uid="uid://bi8mhh4hlfjdn" path="res://assets/fonts/BitcountGridDouble_Roman-Light.ttf" id="1_tt47m"]
+[ext_resource type="Script" uid="uid://8nsebb0mpxet" path="res://scripts/connect_4.gd" id="1_v300n"]
+[ext_resource type="FontFile" uid="uid://d27trxaid87fx" path="res://assets/fonts/BitcountGridDouble_Roman-Medium.ttf" id="2_v300n"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h3hst"]
+bg_color = Color(0.15684319, 0.14440888, 0.14440873, 1)
+corner_radius_top_left = 35
+corner_radius_top_right = 35
+corner_radius_bottom_right = 35
+corner_radius_bottom_left = 35
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d3dym"]
+bg_color = Color(0.06053029, 0.06053038, 0.060530327, 1)
+corner_radius_top_left = 35
+corner_radius_top_right = 35
+corner_radius_bottom_right = 35
+corner_radius_bottom_left = 35
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tt47m"]
+bg_color = Color(0.099985994, 0.09998601, 0.099985965, 1)
+corner_radius_top_left = 35
+corner_radius_top_right = 35
+corner_radius_bottom_right = 35
+corner_radius_bottom_left = 35
+
+[node name="connect 4" type="Control" unique_id=1176757879]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_v300n")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1230701834]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.3529412, 0.3529412, 1)
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=94848143]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -257.0
+offset_top = -241.0
+offset_right = 257.0
+offset_bottom = 199.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 7
+
+[node name="Button" type="Button" parent="GridContainer" unique_id=639730028]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button2" type="Button" parent="GridContainer" unique_id=18422531]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button3" type="Button" parent="GridContainer" unique_id=959727366]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button4" type="Button" parent="GridContainer" unique_id=687381545]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button5" type="Button" parent="GridContainer" unique_id=1690553153]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button6" type="Button" parent="GridContainer" unique_id=309570325]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button7" type="Button" parent="GridContainer" unique_id=710296576]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button8" type="Button" parent="GridContainer" unique_id=1322402489]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button9" type="Button" parent="GridContainer" unique_id=881521089]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button10" type="Button" parent="GridContainer" unique_id=810988335]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button11" type="Button" parent="GridContainer" unique_id=833985218]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button12" type="Button" parent="GridContainer" unique_id=1000657001]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button13" type="Button" parent="GridContainer" unique_id=116425151]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button14" type="Button" parent="GridContainer" unique_id=1784277040]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button15" type="Button" parent="GridContainer" unique_id=1583282263]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button16" type="Button" parent="GridContainer" unique_id=1640292330]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button17" type="Button" parent="GridContainer" unique_id=1877698544]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button18" type="Button" parent="GridContainer" unique_id=821084300]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button19" type="Button" parent="GridContainer" unique_id=1525228789]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button20" type="Button" parent="GridContainer" unique_id=757320774]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button21" type="Button" parent="GridContainer" unique_id=469845761]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button22" type="Button" parent="GridContainer" unique_id=659188740]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button23" type="Button" parent="GridContainer" unique_id=1635536234]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button24" type="Button" parent="GridContainer" unique_id=1839979970]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button25" type="Button" parent="GridContainer" unique_id=718576291]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button26" type="Button" parent="GridContainer" unique_id=1182152265]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button27" type="Button" parent="GridContainer" unique_id=1057354752]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button28" type="Button" parent="GridContainer" unique_id=1967730003]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button29" type="Button" parent="GridContainer" unique_id=1619489398]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button30" type="Button" parent="GridContainer" unique_id=619195979]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button31" type="Button" parent="GridContainer" unique_id=1394795540]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button32" type="Button" parent="GridContainer" unique_id=359541521]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button33" type="Button" parent="GridContainer" unique_id=96140507]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button34" type="Button" parent="GridContainer" unique_id=279280940]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button35" type="Button" parent="GridContainer" unique_id=188505703]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button36" type="Button" parent="GridContainer" unique_id=1156004596]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button37" type="Button" parent="GridContainer" unique_id=71973135]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button38" type="Button" parent="GridContainer" unique_id=2137184941]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button39" type="Button" parent="GridContainer" unique_id=816853774]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button40" type="Button" parent="GridContainer" unique_id=853427089]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button41" type="Button" parent="GridContainer" unique_id=207957298]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="Button42" type="Button" parent="GridContainer" unique_id=126146238]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_h3hst")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_d3dym")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tt47m")
+
+[node name="vs cpu" type="CheckButton" parent="." unique_id=1159561915]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -276.0
+offset_top = 23.0
+offset_right = -12.0
+offset_bottom = 50.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("1_tt47m")
+theme_override_font_sizes/font_size = 15
+text = "Activate automated enemy"
+
+[node name="status" type="Label" parent="." unique_id=1503128301]
+custom_minimum_size = Vector2(200, 100)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 53.0
+offset_top = -49.0
+offset_right = 253.0
+offset_bottom = 51.0
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_tt47m")
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="reset" type="Button" parent="." unique_id=236582318]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -139.0
+offset_top = -91.0
+offset_right = 161.0
+offset_bottom = -31.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_v300n")
+theme_override_font_sizes/font_size = 40
+text = "RESET"
+
+[node name="menu" type="Button" parent="." unique_id=1985571659]
+custom_minimum_size = Vector2(180, 40)
+layout_mode = 1
+offset_left = 16.0
+offset_top = 14.0
+offset_right = 196.0
+offset_bottom = 54.0
+text = "<-- Back to Menu"
+
+[node name="score" type="Label" parent="." unique_id=150564813]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -253.0
+offset_top = -100.0
+offset_right = -53.0
+offset_bottom = 100.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_tt47m")
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[connection signal="toggled" from="vs cpu" to="." method="_on_vs_cpu_toggled"]
+[connection signal="pressed" from="reset" to="." method="_on_reset_pressed"]
+[connection signal="pressed" from="menu" to="." method="_on_menu_pressed"]
